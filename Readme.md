@@ -1,6 +1,6 @@
 Manga-Kun-Reviews 
 
-Github Link: https://github.com/NishantA9/Manga-Kun-Reviews
+Github Link: https://github.com/NishantA9/old-manga-kun
 
 Manga-Kun Reviews is a personal book collection web application built using Node.js, Express, PostgreSQL, and EJS.
 The application allows users to add, view, edit, and delete books they have read through a clean CRUD-based workflow.
